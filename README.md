@@ -3,6 +3,8 @@
 **Lion Chisaguano**  
 Universidad San Francisco de Quito · IIN 2002 · Fall 2026
 
+**[Ver el portafolio web completo](https://leofabrici663-dotcom.github.io/Portafolio-Analitica-Power-BI/)**
+
 ## Presentación
 
 Este portafolio reúne las actividades y los proyectos desarrollados durante el curso de Analítica y Power BI. Su propósito es mostrar el trabajo realizado con Excel y Power BI, desde la preparación de datos hasta la creación de indicadores y reportes.
@@ -15,7 +17,8 @@ Este portafolio reúne las actividades y los proyectos desarrollados durante el 
 | Power BI | Introducción a Power BI |
 | Power BI | Introduction to DAX in Power BI |
 | Power BI | Modelado de datos |
-| Power BI | Power BI Fundamentals |
+| Power BI | Power BI Fundamentals — Track |
+| Power BI | Case Study |
 | Power BI | Preparación de datos |
 | Power BI | Visualización de datos |
 
